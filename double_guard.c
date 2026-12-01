@@ -10,7 +10,7 @@
 #define OTP_LEN      4
 #define MAGIC_ADDR   0x20
 #define MAGIC_VAL    0xA5
-#define PHONE        "+916381731967"   // country code, no spaces
+#define PHONE        "+916381731967"   
 
 #define TEST_CALL    1                 // 1 = ring the phone at startup, 0 = skip
 
